@@ -15,5 +15,19 @@ mvn spring-boot:run
 # gRPC server sur port 9090
 ```
 
+## 📸 Captures d'écran
+
+### Service gRPC
+![gRPC Service](img.png)
+
+### Test avec BloomRPC
+![BloomRPC](img_1.png)
+
+### Requête gRPC
+![gRPC Request](img_2.png)
+
+### Réponse gRPC
+![gRPC Response](img_3.png)
+
 ---
 *Projet réalisé par Ilyas MICHICH - Janvier 2026*
